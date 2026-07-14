@@ -1,0 +1,500 @@
+2026-07-14T13:39:15.442783Z [INFO] gateway - Health check passed latency=85.96ms status=204 trace_id=985ab28f20474756
+2026-07-14T13:39:16.442783Z [WARN] order-service - Session validated latency=293.63ms status=201 trace_id=911601d08a13447e
+2026-07-14T13:39:17.442783Z [WARN] gateway - Request processed successfully latency=77.67ms status=204 trace_id=29784cde60ae4027
+2026-07-14T13:39:18.442783Z [INFO] payment-api - Session validated latency=177.82ms status=204 trace_id=656b74c7b86c45f5
+2026-07-14T13:39:19.442783Z [INFO] order-service - Session validated latency=83.92ms status=204 trace_id=0637fdceb1f14e41
+2026-07-14T13:39:20.442783Z [WARN] inventory-api - Background job completed latency=303.36ms status=204 trace_id=6b708b972ac7449d
+2026-07-14T13:39:21.442783Z [DEBUG] inventory-api - Cache hit for user profile latency=35.28ms status=200 trace_id=5e83e8a21bb9446a
+2026-07-14T13:39:22.442783Z [INFO] order-service - Request processed successfully latency=146.15ms status=204 trace_id=bc83dd2fb1e44278
+2026-07-14T13:39:23.442783Z [INFO] inventory-api - Session validated latency=237.12ms status=204 trace_id=5378f4bce1ac40d9
+2026-07-14T13:39:24.442783Z [DEBUG] inventory-api - Cache hit for user profile latency=163.29ms status=200 trace_id=7034fb10ae79490c
+2026-07-14T13:39:25.442783Z [WARN] auth-service - Request processed successfully latency=241.06ms status=200 trace_id=9ceeab2b8f994bdc
+2026-07-14T13:39:26.442783Z [WARN] order-service - Session validated latency=345.06ms status=201 trace_id=6030590c1d6248d4
+2026-07-14T13:39:27.442783Z [WARN] payment-api - Request processed successfully latency=54.24ms status=201 trace_id=bb75ecba37814545
+2026-07-14T13:39:28.442783Z [WARN] inventory-api - Session validated latency=33.66ms status=200 trace_id=045bbfde5ac64b2d
+2026-07-14T13:39:29.442783Z [WARN] order-service - Background job completed latency=203.53ms status=201 trace_id=c095f92a37c84621
+2026-07-14T13:39:30.442783Z [WARN] payment-api - Health check passed latency=118.82ms status=201 trace_id=ada9089562db45ab
+2026-07-14T13:39:31.442783Z [DEBUG] payment-api - Cache hit for user profile latency=303.46ms status=200 trace_id=3bf0fcd9dab94440
+2026-07-14T13:39:32.442783Z [DEBUG] inventory-api - Health check passed latency=72.43ms status=204 trace_id=0e9401d254274d82
+2026-07-14T13:39:33.442783Z [INFO] gateway - Health check passed latency=145.0ms status=204 trace_id=d062fa9e1d3f42a4
+2026-07-14T13:39:34.442783Z [INFO] inventory-api - Cache hit for user profile latency=46.19ms status=204 trace_id=feeae32d756e45b1
+2026-07-14T13:39:35.442783Z [DEBUG] gateway - Health check passed latency=105.84ms status=201 trace_id=5ea6c780f27e40e8
+2026-07-14T13:39:36.442783Z [INFO] auth-service - Health check passed latency=227.03ms status=200 trace_id=1f87cdd4d13e43ed
+2026-07-14T13:39:37.442783Z [INFO] auth-service - Request processed successfully latency=338.59ms status=200 trace_id=29d0153eb6ca4746
+2026-07-14T13:39:38.442783Z [WARN] order-service - Background job completed latency=200.17ms status=201 trace_id=b6d0b159b8f645ed
+2026-07-14T13:39:39.442783Z [INFO] order-service - Health check passed latency=306.86ms status=200 trace_id=bcfaf3a6a67f4e47
+2026-07-14T13:39:40.442783Z [DEBUG] gateway - Cache hit for user profile latency=195.68ms status=200 trace_id=37827d8c85da4924
+2026-07-14T13:39:41.442783Z [DEBUG] order-service - Session validated latency=79.54ms status=204 trace_id=504587bcd6934fca
+2026-07-14T13:39:42.442783Z [DEBUG] gateway - Cache hit for user profile latency=303.7ms status=201 trace_id=ce3de4eb1ecf4622
+2026-07-14T13:39:43.442783Z [DEBUG] inventory-api - Background job completed latency=132.17ms status=204 trace_id=ff3df285b108492a
+2026-07-14T13:39:44.442783Z [WARN] order-service - Health check passed latency=78.82ms status=201 trace_id=6dfe2a26e8324acb
+2026-07-14T13:39:45.442783Z [WARN] order-service - Health check passed latency=312.2ms status=201 trace_id=a092fdf71b5f447d
+2026-07-14T13:39:46.442783Z [DEBUG] auth-service - Session validated latency=91.63ms status=204 trace_id=064e8c4a80d345df
+2026-07-14T13:39:47.442783Z [DEBUG] gateway - Health check passed latency=130.29ms status=200 trace_id=57fd1384941544db
+2026-07-14T13:39:48.442783Z [DEBUG] inventory-api - Request processed successfully latency=42.59ms status=204 trace_id=cb17427756db4d6d
+2026-07-14T13:39:49.442783Z [DEBUG] inventory-api - Session validated latency=34.94ms status=200 trace_id=acb6b829e5a6401b
+2026-07-14T13:39:50.442783Z [INFO] order-service - Session validated latency=316.06ms status=200 trace_id=74743a4272dd450a
+2026-07-14T13:39:51.442783Z [WARN] payment-api - Cache hit for user profile latency=163.94ms status=201 trace_id=18a356595b6041cf
+2026-07-14T13:39:52.442783Z [DEBUG] payment-api - Health check passed latency=161.42ms status=201 trace_id=56e466e545c747c9
+2026-07-14T13:39:53.442783Z [WARN] payment-api - Request processed successfully latency=202.58ms status=201 trace_id=7ae330b2347d4501
+2026-07-14T13:39:54.442783Z [WARN] order-service - Request processed successfully latency=341.06ms status=200 trace_id=0cee1777302d466f
+2026-07-14T13:39:55.442783Z [DEBUG] inventory-api - Session validated latency=56.58ms status=201 trace_id=06785894194e4f1a
+2026-07-14T13:39:56.442783Z [DEBUG] auth-service - Session validated latency=95.26ms status=200 trace_id=3544bbada08f47f0
+2026-07-14T13:39:57.442783Z [WARN] order-service - Cache hit for user profile latency=314.59ms status=204 trace_id=2af109e783cc438a
+2026-07-14T13:39:58.442783Z [INFO] inventory-api - Session validated latency=109.69ms status=201 trace_id=a95749c4939549ff
+2026-07-14T13:39:59.442783Z [DEBUG] auth-service - Cache hit for user profile latency=185.13ms status=201 trace_id=258f3c8ca43949b0
+2026-07-14T13:40:00.442783Z [INFO] auth-service - Background job completed latency=75.5ms status=204 trace_id=fc64c52d6d9748e7
+2026-07-14T13:40:01.442783Z [DEBUG] auth-service - Request processed successfully latency=334.45ms status=200 trace_id=5df2cab0cbe74dd2
+2026-07-14T13:40:02.442783Z [WARN] payment-api - Request processed successfully latency=217.55ms status=204 trace_id=1bd6d8f979e74bdb
+2026-07-14T13:40:03.442783Z [INFO] gateway - Background job completed latency=34.24ms status=200 trace_id=2e01cd5438254707
+2026-07-14T13:40:04.442783Z [DEBUG] gateway - Request processed successfully latency=243.71ms status=201 trace_id=370c331574a34802
+2026-07-14T13:40:05.442783Z [WARN] payment-api - Health check passed latency=314.09ms status=200 trace_id=25796ffa4d4343a6
+2026-07-14T13:40:06.442783Z [DEBUG] order-service - Request processed successfully latency=120.64ms status=201 trace_id=18b4600911e44d25
+2026-07-14T13:40:07.442783Z [DEBUG] inventory-api - Cache hit for user profile latency=277.84ms status=200 trace_id=d700c5b4cfb642e9
+2026-07-14T13:40:08.442783Z [DEBUG] gateway - Session validated latency=65.71ms status=201 trace_id=d913da357b984ecc
+2026-07-14T13:40:09.442783Z [DEBUG] inventory-api - Session validated latency=69.84ms status=201 trace_id=90510f24200b45d4
+2026-07-14T13:40:10.442783Z [WARN] payment-api - Background job completed latency=343.7ms status=201 trace_id=4445ae1a012e488a
+2026-07-14T13:40:11.442783Z [INFO] gateway - Cache hit for user profile latency=205.86ms status=200 trace_id=851575f8d5e340ff
+2026-07-14T13:40:12.442783Z [WARN] gateway - Session validated latency=104.4ms status=201 trace_id=9f5b28fb872a4bd6
+2026-07-14T13:40:13.442783Z [INFO] auth-service - Cache hit for user profile latency=345.07ms status=204 trace_id=d9939e6afbee469d
+2026-07-14T13:40:14.442783Z [INFO] auth-service - Session validated latency=60.51ms status=201 trace_id=d69410a5e83b4405
+2026-07-14T13:40:15.442783Z [DEBUG] gateway - Cache hit for user profile latency=65.91ms status=200 trace_id=5317de45c58a4e9e
+2026-07-14T13:40:16.442783Z [WARN] inventory-api - Background job completed latency=48.31ms status=204 trace_id=e7c66fe1d5d64dc1
+2026-07-14T13:40:17.442783Z [INFO] gateway - Session validated latency=172.25ms status=204 trace_id=f2710ebe4a56479c
+2026-07-14T13:40:18.442783Z [DEBUG] auth-service - Health check passed latency=133.58ms status=201 trace_id=f43ad303056d4dc5
+2026-07-14T13:40:19.442783Z [INFO] inventory-api - Health check passed latency=23.77ms status=201 trace_id=b40467b0a1ff480f
+2026-07-14T13:40:20.442783Z [WARN] order-service - Cache hit for user profile latency=98.78ms status=200 trace_id=4644181ad3b54027
+2026-07-14T13:40:21.442783Z [DEBUG] gateway - Health check passed latency=79.96ms status=200 trace_id=f668becda3794585
+2026-07-14T13:40:22.442783Z [INFO] auth-service - Cache hit for user profile latency=183.7ms status=200 trace_id=154f462e8b9d4eb7
+2026-07-14T13:40:23.442783Z [DEBUG] auth-service - Background job completed latency=46.71ms status=204 trace_id=2cfd97ba77ba4992
+2026-07-14T13:40:24.442783Z [WARN] gateway - Session validated latency=347.22ms status=201 trace_id=4c9cba72705645d9
+2026-07-14T13:40:25.442783Z [WARN] payment-api - Background job completed latency=38.82ms status=201 trace_id=65db0b5984d549e7
+2026-07-14T13:40:26.442783Z [INFO] auth-service - Background job completed latency=154.81ms status=204 trace_id=4d79c96edb054542
+2026-07-14T13:40:27.442783Z [INFO] gateway - Cache hit for user profile latency=248.53ms status=204 trace_id=bcf30033220143b4
+2026-07-14T13:40:28.442783Z [DEBUG] order-service - Session validated latency=53.14ms status=204 trace_id=0e2adf26102f4ea5
+2026-07-14T13:40:29.442783Z [INFO] gateway - Cache hit for user profile latency=298.01ms status=201 trace_id=b276768062ea49b2
+2026-07-14T13:40:30.442783Z [WARN] auth-service - Request processed successfully latency=240.13ms status=200 trace_id=b21ce74a57644e5d
+2026-07-14T13:40:31.442783Z [ERROR] inventory-api - Rate limit exceeded for client latency=1489.08ms status=504 trace_id=a8974338fa0c45c8
+2026-07-14T13:40:32.442783Z [INFO] inventory-api - Request processed successfully latency=36.24ms status=201 trace_id=f7eb1a4dbd3f4d7c
+2026-07-14T13:40:33.442783Z [WARN] gateway - Cache hit for user profile latency=341.5ms status=201 trace_id=29237efd239040ec
+2026-07-14T13:40:34.442783Z [DEBUG] payment-api - Cache hit for user profile latency=112.73ms status=204 trace_id=1dd1cbd545394399
+2026-07-14T13:40:35.442783Z [DEBUG] order-service - Cache hit for user profile latency=178.61ms status=200 trace_id=01e7fcb2c5584c51
+2026-07-14T13:40:36.442783Z [WARN] payment-api - Background job completed latency=161.12ms status=201 trace_id=da17bebab33a4525
+2026-07-14T13:40:37.442783Z [DEBUG] order-service - Session validated latency=339.97ms status=204 trace_id=c5bf88dd365c4143
+2026-07-14T13:40:38.442783Z [DEBUG] auth-service - Background job completed latency=257.5ms status=204 trace_id=e08ec59cff654ce6
+2026-07-14T13:40:39.442783Z [DEBUG] payment-api - Cache hit for user profile latency=238.12ms status=204 trace_id=02077f2e7bf7468d
+2026-07-14T13:40:40.442783Z [DEBUG] auth-service - Request processed successfully latency=122.88ms status=204 trace_id=0ec1d32ae00d44b8
+2026-07-14T13:40:41.442783Z [WARN] inventory-api - Session validated latency=74.45ms status=200 trace_id=cc590ac2b4504003
+2026-07-14T13:40:42.442783Z [DEBUG] inventory-api - Session validated latency=183.14ms status=201 trace_id=6c41c7cee083451f
+2026-07-14T13:40:43.442783Z [INFO] inventory-api - Cache hit for user profile latency=181.14ms status=204 trace_id=c049683652d34c56
+2026-07-14T13:40:44.442783Z [DEBUG] auth-service - Session validated latency=322.97ms status=204 trace_id=5a9a8cd5fd4246c7
+2026-07-14T13:40:45.442783Z [INFO] auth-service - Background job completed latency=293.17ms status=200 trace_id=68698571571040cd
+2026-07-14T13:40:46.442783Z [DEBUG] order-service - Cache hit for user profile latency=47.29ms status=204 trace_id=d921ef2ca3154dfc
+2026-07-14T13:40:47.442783Z [DEBUG] inventory-api - Cache hit for user profile latency=168.27ms status=200 trace_id=004b84afc96e4da4
+2026-07-14T13:40:48.442783Z [DEBUG] inventory-api - Health check passed latency=177.28ms status=201 trace_id=1001934d5c7549e2
+2026-07-14T13:40:49.442783Z [DEBUG] payment-api - Request processed successfully latency=106.77ms status=204 trace_id=e4bfc79e58b3447f
+2026-07-14T13:40:50.442783Z [DEBUG] order-service - Request processed successfully latency=98.04ms status=204 trace_id=7e836a2e545d485e
+2026-07-14T13:40:51.442783Z [DEBUG] payment-api - Request processed successfully latency=145.02ms status=200 trace_id=5e518133227d4d58
+2026-07-14T13:40:52.442783Z [DEBUG] payment-api - Cache hit for user profile latency=187.14ms status=201 trace_id=57ab1d55f98c4401
+2026-07-14T13:40:53.442783Z [DEBUG] payment-api - Background job completed latency=256.08ms status=204 trace_id=090a3860366d4f36
+2026-07-14T13:40:54.442783Z [INFO] inventory-api - Health check passed latency=116.84ms status=201 trace_id=c67d2341d41f4265
+2026-07-14T13:40:55.442783Z [WARN] gateway - Background job completed latency=306.54ms status=204 trace_id=c5b1bf2491974497
+2026-07-14T13:40:56.442783Z [WARN] gateway - Cache hit for user profile latency=223.05ms status=201 trace_id=b799a57cdf6e4a46
+2026-07-14T13:40:57.442783Z [WARN] gateway - Background job completed latency=252.65ms status=200 trace_id=3e826b7ebbb24686
+2026-07-14T13:40:58.442783Z [INFO] gateway - Background job completed latency=233.39ms status=200 trace_id=fc32d667ed644f86
+2026-07-14T13:40:59.442783Z [DEBUG] order-service - Request processed successfully latency=256.08ms status=201 trace_id=523c93011b774ff2
+2026-07-14T13:41:00.442783Z [INFO] payment-api - Cache hit for user profile latency=299.94ms status=200 trace_id=a149d4538a26446a
+2026-07-14T13:41:01.442783Z [WARN] auth-service - Background job completed latency=43.77ms status=204 trace_id=d48ca2d1e7ba42ae
+2026-07-14T13:41:02.442783Z [DEBUG] inventory-api - Health check passed latency=325.18ms status=200 trace_id=f45ae32b600e41d2
+2026-07-14T13:41:03.442783Z [WARN] payment-api - Session validated latency=66.72ms status=201 trace_id=ab2abff1d58747cd
+2026-07-14T13:41:04.442783Z [WARN] order-service - Session validated latency=94.25ms status=200 trace_id=21b74471492d4728
+2026-07-14T13:41:05.442783Z [INFO] gateway - Request processed successfully latency=218.21ms status=200 trace_id=064e45b020494f70
+2026-07-14T13:41:06.442783Z [WARN] auth-service - Session validated latency=235.62ms status=200 trace_id=183cce3fa68e456d
+2026-07-14T13:41:07.442783Z [WARN] inventory-api - Cache hit for user profile latency=65.85ms status=201 trace_id=fa43153f746a43a3
+2026-07-14T13:41:08.442783Z [INFO] inventory-api - Session validated latency=206.1ms status=204 trace_id=a98af70ccb654822
+2026-07-14T13:41:09.442783Z [WARN] inventory-api - Background job completed latency=344.73ms status=200 trace_id=6b94b12da8aa4ab1
+2026-07-14T13:41:10.442783Z [WARN] payment-api - Request processed successfully latency=237.98ms status=200 trace_id=1ca2f8adffed4949
+2026-07-14T13:41:11.442783Z [DEBUG] payment-api - Cache hit for user profile latency=290.8ms status=200 trace_id=728edd5e3cd84a0e
+2026-07-14T13:41:12.442783Z [DEBUG] auth-service - Background job completed latency=88.92ms status=204 trace_id=6a8ec9e4731f44f1
+2026-07-14T13:41:13.442783Z [DEBUG] gateway - Background job completed latency=233.69ms status=201 trace_id=ceba07cddcd34fa2
+2026-07-14T13:41:14.442783Z [INFO] order-service - Cache hit for user profile latency=106.86ms status=200 trace_id=3ccb7f0dd71349e9
+2026-07-14T13:41:15.442783Z [INFO] auth-service - Cache hit for user profile latency=266.67ms status=204 trace_id=1c7c942dd7844660
+2026-07-14T13:41:16.442783Z [INFO] auth-service - Background job completed latency=114.19ms status=201 trace_id=eeedc99a9e6f42e6
+2026-07-14T13:41:17.442783Z [WARN] gateway - Request processed successfully latency=276.68ms status=200 trace_id=c9912e9c0d4a465f
+2026-07-14T13:41:18.442783Z [WARN] payment-api - Background job completed latency=235.65ms status=201 trace_id=32687118cb4b443a
+2026-07-14T13:41:19.442783Z [DEBUG] order-service - Background job completed latency=312.92ms status=200 trace_id=dbf6d76a57354826
+2026-07-14T13:41:20.442783Z [WARN] auth-service - Request processed successfully latency=64.81ms status=200 trace_id=7e70f353d5b4490f
+2026-07-14T13:41:21.442783Z [INFO] gateway - Request processed successfully latency=248.3ms status=204 trace_id=3ad81482ab6343d7
+2026-07-14T13:41:22.442783Z [DEBUG] gateway - Health check passed latency=135.89ms status=200 trace_id=71da281566aa4a1a
+2026-07-14T13:41:23.442783Z [INFO] payment-api - Session validated latency=175.31ms status=200 trace_id=efec2110301640f9
+2026-07-14T13:41:24.442783Z [INFO] inventory-api - Cache hit for user profile latency=287.92ms status=200 trace_id=c275571f89d5494e
+2026-07-14T13:41:25.442783Z [WARN] inventory-api - Session validated latency=48.02ms status=201 trace_id=07a0ed0121bc4e2c
+2026-07-14T13:41:26.442783Z [INFO] gateway - Request processed successfully latency=315.97ms status=204 trace_id=b3f03f0944d14a8c
+2026-07-14T13:41:27.442783Z [INFO] payment-api - Background job completed latency=330.8ms status=204 trace_id=42b260f8b9804f51
+2026-07-14T13:41:28.442783Z [INFO] gateway - Cache hit for user profile latency=220.93ms status=204 trace_id=688833971ece4b0d
+2026-07-14T13:41:29.442783Z [DEBUG] order-service - Cache hit for user profile latency=76.62ms status=200 trace_id=6c15a6e333ba4308
+2026-07-14T13:41:30.442783Z [DEBUG] gateway - Cache hit for user profile latency=95.19ms status=204 trace_id=2170ec2b0076464d
+2026-07-14T13:41:31.442783Z [WARN] auth-service - Request processed successfully latency=61.36ms status=204 trace_id=b048ed3bff3044da
+2026-07-14T13:41:32.442783Z [DEBUG] order-service - Health check passed latency=244.31ms status=204 trace_id=58f2da7ae16e4521
+2026-07-14T13:41:33.442783Z [WARN] payment-api - Background job completed latency=317.2ms status=200 trace_id=f53dd0908c9640e5
+2026-07-14T13:41:34.442783Z [INFO] inventory-api - Health check passed latency=30.67ms status=201 trace_id=4803cbfe6a98489e
+2026-07-14T13:41:35.442783Z [ERROR] payment-api - Database query failed: deadlock detected latency=2266.13ms status=503 trace_id=070b313b5f084b0c
+2026-07-14T13:41:36.442783Z [INFO] order-service - Session validated latency=264.8ms status=201 trace_id=f4bc49eaf08b4fc7
+2026-07-14T13:41:37.442783Z [INFO] order-service - Session validated latency=349.26ms status=200 trace_id=48bba8c22f3d4f6f
+2026-07-14T13:41:38.442783Z [INFO] gateway - Background job completed latency=223.43ms status=201 trace_id=78e82647e4ea45d6
+2026-07-14T13:41:39.442783Z [DEBUG] order-service - Health check passed latency=47.59ms status=200 trace_id=b961b2824a9b4266
+2026-07-14T13:41:40.442783Z [INFO] order-service - Background job completed latency=167.32ms status=200 trace_id=94431ac9cb4f4ab3
+2026-07-14T13:41:41.442783Z [WARN] inventory-api - Cache hit for user profile latency=293.78ms status=204 trace_id=3e2cea0629f645e2
+2026-07-14T13:41:42.442783Z [WARN] gateway - Background job completed latency=198.62ms status=200 trace_id=11bd142352094211
+2026-07-14T13:41:43.442783Z [WARN] inventory-api - Background job completed latency=135.19ms status=200 trace_id=9a3ffbfd8f6f4350
+2026-07-14T13:41:44.442783Z [DEBUG] inventory-api - Session validated latency=330.13ms status=204 trace_id=68ebdd59e1034adc
+2026-07-14T13:41:45.442783Z [WARN] inventory-api - Health check passed latency=193.51ms status=201 trace_id=fde8727a2f77407a
+2026-07-14T13:41:46.442783Z [WARN] auth-service - Request processed successfully latency=150.72ms status=201 trace_id=5c32b5e6455b4c3e
+2026-07-14T13:41:47.442783Z [DEBUG] auth-service - Request processed successfully latency=146.44ms status=200 trace_id=315c97cb77e44417
+2026-07-14T13:41:48.442783Z [INFO] gateway - Health check passed latency=229.21ms status=200 trace_id=17ff2bbdb11a4a78
+2026-07-14T13:41:49.442783Z [DEBUG] payment-api - Request processed successfully latency=303.38ms status=201 trace_id=983d8d6a5c794485
+2026-07-14T13:41:50.442783Z [DEBUG] payment-api - Background job completed latency=30.92ms status=201 trace_id=5573b32523f048e9
+2026-07-14T13:41:51.442783Z [WARN] gateway - Session validated latency=198.13ms status=201 trace_id=f0cae24378004864
+2026-07-14T13:41:52.442783Z [DEBUG] payment-api - Background job completed latency=166.48ms status=201 trace_id=16537c02c9154bfc
+2026-07-14T13:41:53.442783Z [INFO] auth-service - Request processed successfully latency=237.42ms status=201 trace_id=09cfe14a81c94359
+2026-07-14T13:41:54.442783Z [INFO] gateway - Session validated latency=234.33ms status=200 trace_id=766314d288f146cf
+2026-07-14T13:41:55.442783Z [INFO] gateway - Background job completed latency=125.13ms status=200 trace_id=84ae1cac989b408f
+2026-07-14T13:41:56.442783Z [INFO] order-service - Background job completed latency=144.92ms status=204 trace_id=f2b30bba077a4d7b
+2026-07-14T13:41:57.442783Z [WARN] inventory-api - Request processed successfully latency=293.45ms status=204 trace_id=f6b0e8ded0f744fa
+2026-07-14T13:41:58.442783Z [DEBUG] order-service - Request processed successfully latency=58.33ms status=200 trace_id=7e8c22c9f8334a3b
+2026-07-14T13:41:59.442783Z [WARN] auth-service - Request processed successfully latency=58.76ms status=201 trace_id=b6d730a36cd6476a
+2026-07-14T13:42:00.442783Z [WARN] gateway - Health check passed latency=347.52ms status=200 trace_id=ec2b1cd46a464086
+2026-07-14T13:42:01.442783Z [INFO] order-service - Request processed successfully latency=310.14ms status=201 trace_id=410c4a19beae4ad2
+2026-07-14T13:42:02.442783Z [INFO] gateway - Cache hit for user profile latency=35.72ms status=201 trace_id=1e387891f1d9434b
+2026-07-14T13:42:03.442783Z [INFO] order-service - Cache hit for user profile latency=285.1ms status=201 trace_id=448296affb96468e
+2026-07-14T13:42:04.442783Z [WARN] gateway - Background job completed latency=273.9ms status=204 trace_id=3e1e69dc8e5d4a3f
+2026-07-14T13:42:05.442783Z [INFO] payment-api - Health check passed latency=213.41ms status=204 trace_id=5d0bef335cd049e7
+2026-07-14T13:42:06.442783Z [DEBUG] inventory-api - Request processed successfully latency=286.73ms status=200 trace_id=25c0a315c37e4fc4
+2026-07-14T13:42:07.442783Z [WARN] gateway - Background job completed latency=318.73ms status=204 trace_id=fdec0f625ee04ce4
+2026-07-14T13:42:08.442783Z [WARN] inventory-api - Background job completed latency=336.73ms status=201 trace_id=b95c597651f147ff
+2026-07-14T13:42:09.442783Z [WARN] auth-service - Health check passed latency=171.23ms status=200 trace_id=9a599a9745b540c1
+2026-07-14T13:42:10.442783Z [DEBUG] auth-service - Background job completed latency=50.31ms status=201 trace_id=32931a806a02452b
+2026-07-14T13:42:11.442783Z [INFO] auth-service - Cache hit for user profile latency=141.92ms status=204 trace_id=cbabc106587a4a32
+2026-07-14T13:42:12.442783Z [DEBUG] auth-service - Session validated latency=124.03ms status=201 trace_id=a0968a3141554a9e
+2026-07-14T13:42:13.442783Z [WARN] gateway - Background job completed latency=220.14ms status=200 trace_id=979c623701fa4aa8
+2026-07-14T13:42:14.442783Z [DEBUG] auth-service - Background job completed latency=349.45ms status=200 trace_id=bff02bf8ec784d2b
+2026-07-14T13:42:15.442783Z [WARN] order-service - Session validated latency=337.74ms status=204 trace_id=dca521f45b4445c7
+2026-07-14T13:42:16.442783Z [DEBUG] payment-api - Session validated latency=245.77ms status=204 trace_id=4b1d93e800374a9e
+2026-07-14T13:42:17.442783Z [DEBUG] order-service - Health check passed latency=82.32ms status=201 trace_id=ea482853be1548d9
+2026-07-14T13:42:18.442783Z [WARN] order-service - Request processed successfully latency=273.92ms status=204 trace_id=7015fd129fc840e2
+2026-07-14T13:42:19.442783Z [INFO] auth-service - Cache hit for user profile latency=191.99ms status=201 trace_id=a2a4aceee4cf4b6e
+2026-07-14T13:42:20.442783Z [INFO] auth-service - Background job completed latency=234.67ms status=204 trace_id=9f6c22c01065433b
+2026-07-14T13:42:21.442783Z [INFO] order-service - Cache hit for user profile latency=190.75ms status=200 trace_id=4795094d8e574e1d
+2026-07-14T13:42:22.442783Z [INFO] gateway - Background job completed latency=343.51ms status=200 trace_id=eaa711f485d244f6
+2026-07-14T13:42:23.442783Z [DEBUG] order-service - Session validated latency=173.11ms status=200 trace_id=d3f827f04d1e45e4
+2026-07-14T13:42:24.442783Z [DEBUG] gateway - Health check passed latency=27.07ms status=200 trace_id=aeac757ac3764c71
+2026-07-14T13:42:25.442783Z [INFO] order-service - Request processed successfully latency=133.35ms status=204 trace_id=c638274734184b25
+2026-07-14T13:42:26.442783Z [ERROR] inventory-api - HTTP 500 Internal Server Error latency=2212.27ms status=502 trace_id=cf1e260149274ce8
+2026-07-14T13:42:27.442783Z [WARN] inventory-api - Background job completed latency=48.81ms status=201 trace_id=7b3bf05a58d9422d
+2026-07-14T13:42:28.442783Z [DEBUG] auth-service - Cache hit for user profile latency=237.1ms status=204 trace_id=5b0d2355a92a407f
+2026-07-14T13:42:29.442783Z [DEBUG] order-service - Session validated latency=193.22ms status=201 trace_id=d72bca9221934e2e
+2026-07-14T13:42:30.442783Z [DEBUG] payment-api - Background job completed latency=120.33ms status=204 trace_id=14d6bab806af4900
+2026-07-14T13:42:31.442783Z [INFO] order-service - Background job completed latency=299.14ms status=204 trace_id=08350cdd674d4cc3
+2026-07-14T13:42:32.442783Z [DEBUG] auth-service - Cache hit for user profile latency=137.96ms status=201 trace_id=ea16b2d46416411d
+2026-07-14T13:42:33.442783Z [WARN] gateway - Request processed successfully latency=210.0ms status=201 trace_id=1a1317dce6994d72
+2026-07-14T13:42:34.442783Z [WARN] inventory-api - Request processed successfully latency=313.41ms status=204 trace_id=0aa8c8c5394f43fe
+2026-07-14T13:42:35.442783Z [DEBUG] order-service - Request processed successfully latency=126.65ms status=201 trace_id=f28f517938f84dc2
+2026-07-14T13:42:36.442783Z [INFO] payment-api - Request processed successfully latency=80.3ms status=204 trace_id=0b532df7fdd245f2
+2026-07-14T13:42:37.442783Z [WARN] gateway - Health check passed latency=233.4ms status=200 trace_id=f07e8553c4f74944
+2026-07-14T13:42:38.442783Z [WARN] auth-service - Request processed successfully latency=89.17ms status=200 trace_id=5f4149f3ec9449b0
+2026-07-14T13:42:39.442783Z [INFO] auth-service - Background job completed latency=68.74ms status=204 trace_id=8f4acef80c8a482c
+2026-07-14T13:42:40.442783Z [DEBUG] auth-service - Health check passed latency=270.78ms status=204 trace_id=bdba0ac2f4e04ab7
+2026-07-14T13:42:41.442783Z [DEBUG] auth-service - Request processed successfully latency=285.11ms status=200 trace_id=dfe5e73820704ba4
+2026-07-14T13:42:42.442783Z [INFO] payment-api - Health check passed latency=292.58ms status=204 trace_id=28d352f84c5849e9
+2026-07-14T13:42:43.442783Z [INFO] payment-api - Request processed successfully latency=165.12ms status=200 trace_id=715217e36f70452b
+2026-07-14T13:42:44.442783Z [DEBUG] order-service - Health check passed latency=243.98ms status=204 trace_id=3f8526960848488d
+2026-07-14T13:42:45.442783Z [DEBUG] payment-api - Request processed successfully latency=175.8ms status=201 trace_id=f7ded861147543f9
+2026-07-14T13:42:46.442783Z [DEBUG] payment-api - Health check passed latency=80.07ms status=201 trace_id=e8385de9d35f4bde
+2026-07-14T13:42:47.442783Z [WARN] payment-api - Request processed successfully latency=152.52ms status=201 trace_id=2d060ea657e74380
+2026-07-14T13:42:48.442783Z [DEBUG] inventory-api - Health check passed latency=217.4ms status=201 trace_id=e8654fef13254400
+2026-07-14T13:42:49.442783Z [INFO] payment-api - Request processed successfully latency=329.96ms status=201 trace_id=511dfabc9934410a
+2026-07-14T13:42:50.442783Z [INFO] gateway - Health check passed latency=196.19ms status=201 trace_id=3347bcedcc174e39
+2026-07-14T13:42:51.442783Z [DEBUG] order-service - Health check passed latency=307.82ms status=201 trace_id=c8d3ba6f15814f1a
+2026-07-14T13:42:52.442783Z [WARN] gateway - Health check passed latency=136.94ms status=200 trace_id=c5afd4aafae4468c
+2026-07-14T13:42:53.442783Z [DEBUG] payment-api - Background job completed latency=80.3ms status=201 trace_id=791c571bab5c4295
+2026-07-14T13:42:54.442783Z [INFO] inventory-api - Background job completed latency=331.51ms status=200 trace_id=8d7f51a5f61048d6
+2026-07-14T13:42:55.442783Z [INFO] auth-service - Background job completed latency=310.25ms status=200 trace_id=91d3d375dc934908
+2026-07-14T13:42:56.442783Z [WARN] auth-service - Session validated latency=64.15ms status=201 trace_id=d5485eb4d612489f
+2026-07-14T13:42:57.442783Z [DEBUG] payment-api - Cache hit for user profile latency=324.58ms status=201 trace_id=553b9a06f2874906
+2026-07-14T13:42:58.442783Z [DEBUG] auth-service - Background job completed latency=75.11ms status=200 trace_id=edf0cae6aaf74bcc
+2026-07-14T13:42:59.442783Z [WARN] payment-api - Session validated latency=134.56ms status=200 trace_id=5d3cf1849dd04c78
+2026-07-14T13:43:00.442783Z [INFO] payment-api - Background job completed latency=268.15ms status=204 trace_id=5d9361f843804786
+2026-07-14T13:43:01.442783Z [INFO] inventory-api - Session validated latency=111.87ms status=204 trace_id=a5ff76691dd64c71
+2026-07-14T13:43:02.442783Z [INFO] order-service - Background job completed latency=334.14ms status=204 trace_id=eff6c7b9a9e54a56
+2026-07-14T13:43:03.442783Z [DEBUG] inventory-api - Cache hit for user profile latency=238.61ms status=200 trace_id=46a02a21147446b2
+2026-07-14T13:43:04.442783Z [DEBUG] gateway - Background job completed latency=269.57ms status=204 trace_id=7114aa7c8d1e449a
+2026-07-14T13:43:05.442783Z [WARN] order-service - Health check passed latency=322.71ms status=200 trace_id=b33e53f492c74fd5
+2026-07-14T13:43:06.442783Z [DEBUG] auth-service - Background job completed latency=148.45ms status=200 trace_id=f2ad9d41cca24b3e
+2026-07-14T13:43:07.442783Z [INFO] auth-service - Request processed successfully latency=268.02ms status=201 trace_id=be77ee1a9de4422c
+2026-07-14T13:43:08.442783Z [INFO] gateway - Cache hit for user profile latency=214.3ms status=200 trace_id=a085c0bc184047a8
+2026-07-14T13:43:09.442783Z [INFO] gateway - Session validated latency=60.04ms status=204 trace_id=fc7484225bb34835
+2026-07-14T13:43:10.442783Z [INFO] inventory-api - Session validated latency=57.46ms status=201 trace_id=2db8bdb3a3c54fcc
+2026-07-14T13:43:11.442783Z [INFO] gateway - Background job completed latency=35.25ms status=200 trace_id=f726a5b8da434d24
+2026-07-14T13:43:12.442783Z [INFO] inventory-api - Health check passed latency=201.87ms status=201 trace_id=e5a95b07690341bd
+2026-07-14T13:43:13.442783Z [WARN] order-service - Session validated latency=307.59ms status=200 trace_id=095e5114e7df4fde
+2026-07-14T13:43:14.442783Z [WARN] order-service - Session validated latency=289.71ms status=200 trace_id=c33cbfc01928472f
+2026-07-14T13:43:15.442783Z [DEBUG] auth-service - Request processed successfully latency=155.71ms status=204 trace_id=2cb0a1303eea49b7
+2026-07-14T13:43:16.442783Z [DEBUG] order-service - Request processed successfully latency=95.9ms status=201 trace_id=79b175d97e2e4931
+2026-07-14T13:43:17.442783Z [WARN] inventory-api - Request processed successfully latency=105.7ms status=200 trace_id=e1755bb8a6614e05
+2026-07-14T13:43:18.442783Z [DEBUG] auth-service - Health check passed latency=328.11ms status=204 trace_id=2992c6f4141441db
+2026-07-14T13:43:19.442783Z [WARN] order-service - Health check passed latency=228.46ms status=204 trace_id=ce04b93adf2a4535
+2026-07-14T13:43:20.442783Z [DEBUG] payment-api - Session validated latency=232.88ms status=201 trace_id=c131ec5e8111499a
+2026-07-14T13:43:21.442783Z [WARN] auth-service - Cache hit for user profile latency=131.84ms status=201 trace_id=3c4e52e8f16c4437
+2026-07-14T13:43:22.442783Z [INFO] inventory-api - Background job completed latency=24.2ms status=204 trace_id=4334378d2a474d55
+2026-07-14T13:43:23.442783Z [DEBUG] payment-api - Background job completed latency=214.33ms status=204 trace_id=ef06d3094ec04435
+2026-07-14T13:43:24.442783Z [WARN] inventory-api - Session validated latency=39.95ms status=204 trace_id=88cf53a4d07b44c2
+2026-07-14T13:43:25.442783Z [WARN] gateway - Session validated latency=96.75ms status=200 trace_id=87b1bee654464b2a
+2026-07-14T13:43:26.442783Z [DEBUG] gateway - Cache hit for user profile latency=216.79ms status=201 trace_id=94d3c10a71614435
+2026-07-14T13:43:27.442783Z [WARN] order-service - Request processed successfully latency=209.03ms status=204 trace_id=21f3ce3615814bf6
+2026-07-14T13:43:28.442783Z [WARN] payment-api - Health check passed latency=86.83ms status=204 trace_id=24c60b7d71114d04
+2026-07-14T13:43:29.442783Z [INFO] gateway - Health check passed latency=309.43ms status=204 trace_id=828dba175a784fdd
+2026-07-14T13:43:30.442783Z [DEBUG] inventory-api - Request processed successfully latency=174.97ms status=204 trace_id=a0d8dea134df4f24
+2026-07-14T13:43:31.442783Z [INFO] inventory-api - Session validated latency=330.09ms status=201 trace_id=631fc8069b7843d9
+2026-07-14T13:43:32.442783Z [INFO] inventory-api - Background job completed latency=319.94ms status=201 trace_id=b2bb6808062d43d7
+2026-07-14T13:43:33.442783Z [ERROR] payment-api - Circuit breaker open for payment-api latency=3835.99ms status=504 trace_id=f4da8f006e3b437d
+2026-07-14T13:43:34.442783Z [INFO] order-service - Health check passed latency=298.56ms status=204 trace_id=bc9dc93e91d24659
+2026-07-14T13:43:35.442783Z [DEBUG] auth-service - Cache hit for user profile latency=309.7ms status=201 trace_id=339c3db5ce944608
+2026-07-14T13:43:36.442783Z [WARN] gateway - Request processed successfully latency=315.96ms status=201 trace_id=f4d2e44396514468
+2026-07-14T13:43:37.442783Z [WARN] order-service - Health check passed latency=74.38ms status=204 trace_id=30d015d0fab14724
+2026-07-14T13:43:38.442783Z [DEBUG] order-service - Request processed successfully latency=253.2ms status=201 trace_id=c9bde78985d64132
+2026-07-14T13:43:39.442783Z [INFO] inventory-api - Request processed successfully latency=50.4ms status=204 trace_id=85012501261a4f35
+2026-07-14T13:43:40.442783Z [ERROR] payment-api - NullPointerException in handler latency=947.04ms status=500 trace_id=3d092437411f4cd0
+2026-07-14T13:43:41.442783Z [INFO] gateway - Request processed successfully latency=257.76ms status=200 trace_id=b87c8ce17a6e45fb
+2026-07-14T13:43:42.442783Z [DEBUG] auth-service - Cache hit for user profile latency=154.13ms status=204 trace_id=6380c94efc8f46f2
+2026-07-14T13:43:43.442783Z [WARN] payment-api - Request processed successfully latency=254.8ms status=204 trace_id=cefccbfe1ee94dbf
+2026-07-14T13:43:44.442783Z [DEBUG] auth-service - Request processed successfully latency=248.99ms status=200 trace_id=18323b8389be44c2
+2026-07-14T13:43:45.442783Z [INFO] gateway - Session validated latency=28.85ms status=201 trace_id=9328e981dcff4eb6
+2026-07-14T13:43:46.442783Z [DEBUG] payment-api - Session validated latency=299.42ms status=201 trace_id=f7fb3123c8174597
+2026-07-14T13:43:47.442783Z [DEBUG] auth-service - Health check passed latency=85.31ms status=204 trace_id=b43b676e109d4c5a
+2026-07-14T13:43:48.442783Z [DEBUG] payment-api - Request processed successfully latency=147.9ms status=200 trace_id=2552f26012d349b9
+2026-07-14T13:43:49.442783Z [DEBUG] payment-api - Session validated latency=343.75ms status=200 trace_id=aee1f2cff87a4ed0
+2026-07-14T13:43:50.442783Z [WARN] order-service - Background job completed latency=136.76ms status=204 trace_id=5ba3c4beb99046e6
+2026-07-14T13:43:51.442783Z [WARN] gateway - Background job completed latency=43.73ms status=204 trace_id=8fc2d8d87ac949f2
+2026-07-14T13:43:52.442783Z [DEBUG] order-service - Cache hit for user profile latency=139.52ms status=201 trace_id=3e972c617f80455b
+2026-07-14T13:43:53.442783Z [DEBUG] order-service - Health check passed latency=329.87ms status=201 trace_id=17cafe0bca014e61
+2026-07-14T13:43:54.442783Z [WARN] order-service - Session validated latency=320.94ms status=200 trace_id=18140610db154d2b
+2026-07-14T13:43:55.442783Z [INFO] auth-service - Session validated latency=235.84ms status=204 trace_id=a9e711f54ca44c33
+2026-07-14T13:43:56.442783Z [DEBUG] payment-api - Cache hit for user profile latency=44.96ms status=200 trace_id=4e1efae7a3f94f9d
+2026-07-14T13:43:57.442783Z [WARN] inventory-api - Session validated latency=222.9ms status=201 trace_id=b09dbfec02aa4abc
+2026-07-14T13:43:58.442783Z [DEBUG] inventory-api - Session validated latency=108.78ms status=200 trace_id=e55bfec0f05d4d45
+2026-07-14T13:43:59.442783Z [DEBUG] payment-api - Cache hit for user profile latency=53.18ms status=200 trace_id=a0d4daa1e3bb4d17
+2026-07-14T13:44:00.442783Z [INFO] payment-api - Cache hit for user profile latency=278.22ms status=200 trace_id=f056db2789354681
+2026-07-14T13:44:01.442783Z [DEBUG] payment-api - Background job completed latency=243.41ms status=200 trace_id=7b216289dd4b44f9
+2026-07-14T13:44:02.442783Z [DEBUG] auth-service - Session validated latency=76.48ms status=204 trace_id=5a776a7ee4024e06
+2026-07-14T13:44:03.442783Z [INFO] gateway - Session validated latency=154.27ms status=200 trace_id=b683a90840e645d9
+2026-07-14T13:44:04.442783Z [INFO] inventory-api - Cache hit for user profile latency=207.34ms status=201 trace_id=e1b2508e4e09436c
+2026-07-14T13:44:05.442783Z [WARN] auth-service - Request processed successfully latency=98.43ms status=201 trace_id=90ab5c8fb0914f36
+2026-07-14T13:44:06.442783Z [WARN] payment-api - Cache hit for user profile latency=77.06ms status=201 trace_id=5300369b4fe04ee3
+2026-07-14T13:44:07.442783Z [DEBUG] auth-service - Session validated latency=85.54ms status=204 trace_id=e5324d1b452a4f50
+2026-07-14T13:44:08.442783Z [WARN] inventory-api - Session validated latency=279.33ms status=204 trace_id=26da16b140cf49b3
+2026-07-14T13:44:09.442783Z [DEBUG] payment-api - Session validated latency=26.89ms status=201 trace_id=ca36095a556a4080
+2026-07-14T13:44:10.442783Z [DEBUG] inventory-api - Health check passed latency=222.23ms status=200 trace_id=a6f959b0a1ca4500
+2026-07-14T13:44:11.442783Z [INFO] payment-api - Cache hit for user profile latency=71.18ms status=204 trace_id=09d405e8177c4d0f
+2026-07-14T13:44:12.442783Z [DEBUG] order-service - Background job completed latency=336.81ms status=204 trace_id=ba3da11c30ad4667
+2026-07-14T13:44:13.442783Z [WARN] auth-service - Request processed successfully latency=151.64ms status=204 trace_id=73acbb0dd1b34882
+2026-07-14T13:44:14.442783Z [DEBUG] inventory-api - Health check passed latency=210.41ms status=204 trace_id=4a9fbc07041a452a
+2026-07-14T13:44:15.442783Z [WARN] auth-service - Cache hit for user profile latency=169.87ms status=200 trace_id=f2a27065d28240ea
+2026-07-14T13:44:16.442783Z [DEBUG] payment-api - Session validated latency=277.78ms status=204 trace_id=7ec4ed6cadb641ce
+2026-07-14T13:44:17.442783Z [DEBUG] order-service - Session validated latency=278.67ms status=204 trace_id=37faac61af104bc8
+2026-07-14T13:44:18.442783Z [INFO] payment-api - Health check passed latency=57.58ms status=201 trace_id=e82728fe421e434e
+2026-07-14T13:44:19.442783Z [DEBUG] order-service - Cache hit for user profile latency=168.14ms status=201 trace_id=07671e7252c74c20
+2026-07-14T13:44:20.442783Z [WARN] auth-service - Health check passed latency=272.92ms status=204 trace_id=b86d1fb4af5246ee
+2026-07-14T13:44:21.442783Z [INFO] order-service - Request processed successfully latency=49.91ms status=204 trace_id=53e180bf45dc4864
+2026-07-14T13:44:22.442783Z [WARN] gateway - Session validated latency=217.47ms status=204 trace_id=82ca2981d7bb4590
+2026-07-14T13:44:23.442783Z [DEBUG] order-service - Health check passed latency=53.16ms status=204 trace_id=462e317e237a455d
+2026-07-14T13:44:24.442783Z [INFO] gateway - Health check passed latency=146.63ms status=204 trace_id=edf8b4796fd44d39
+2026-07-14T13:44:25.442783Z [WARN] gateway - Request processed successfully latency=23.69ms status=200 trace_id=9d40034fa80245b3
+2026-07-14T13:44:26.442783Z [DEBUG] payment-api - Cache hit for user profile latency=335.55ms status=201 trace_id=8c0425d89d274aa6
+2026-07-14T13:44:27.442783Z [WARN] auth-service - Background job completed latency=127.6ms status=200 trace_id=89a1d9d226ce472d
+2026-07-14T13:44:28.442783Z [INFO] order-service - Session validated latency=133.71ms status=200 trace_id=c769f8626c004bd0
+2026-07-14T13:44:29.442783Z [DEBUG] payment-api - Health check passed latency=85.43ms status=201 trace_id=076a269195504445
+2026-07-14T13:44:30.442783Z [INFO] order-service - Health check passed latency=277.09ms status=201 trace_id=67d73cde7a0e4d6a
+2026-07-14T13:44:31.442783Z [DEBUG] payment-api - Request processed successfully latency=223.19ms status=201 trace_id=04bfe254061e4e6d
+2026-07-14T13:44:32.442783Z [DEBUG] payment-api - Health check passed latency=341.61ms status=200 trace_id=a084fce2888d4245
+2026-07-14T13:44:33.442783Z [DEBUG] inventory-api - Cache hit for user profile latency=56.97ms status=201 trace_id=52b07fb2efa14601
+2026-07-14T13:44:34.442783Z [WARN] gateway - Health check passed latency=247.72ms status=200 trace_id=60c21f760dff4f35
+2026-07-14T13:44:35.442783Z [WARN] gateway - Cache hit for user profile latency=113.54ms status=200 trace_id=050e51bdfb89450a
+2026-07-14T13:44:36.442783Z [DEBUG] auth-service - Cache hit for user profile latency=315.71ms status=200 trace_id=4f89c80984f1439e
+2026-07-14T13:44:37.442783Z [DEBUG] payment-api - Session validated latency=166.67ms status=200 trace_id=964123db014b40b7
+2026-07-14T13:44:38.442783Z [WARN] payment-api - Background job completed latency=194.69ms status=204 trace_id=f6b57b40e0c24624
+2026-07-14T13:44:39.442783Z [INFO] gateway - Session validated latency=215.62ms status=204 trace_id=e448afce68944ee7
+2026-07-14T13:44:40.442783Z [INFO] auth-service - Background job completed latency=43.28ms status=200 trace_id=0b85e7dad8ae4d3d
+2026-07-14T13:44:41.442783Z [INFO] order-service - Session validated latency=197.24ms status=201 trace_id=420a3e402d8f4380
+2026-07-14T13:44:42.442783Z [WARN] payment-api - Cache hit for user profile latency=224.67ms status=204 trace_id=f2303f915a8c4353
+2026-07-14T13:44:43.442783Z [DEBUG] auth-service - Background job completed latency=26.0ms status=201 trace_id=8902b208d0d8476b
+2026-07-14T13:44:44.442783Z [DEBUG] gateway - Request processed successfully latency=333.31ms status=200 trace_id=dce9ceffef474960
+2026-07-14T13:44:45.442783Z [INFO] gateway - Health check passed latency=239.16ms status=204 trace_id=99c6039888584272
+2026-07-14T13:44:46.442783Z [INFO] auth-service - Health check passed latency=259.91ms status=200 trace_id=d44b94ee17524982
+2026-07-14T13:44:47.442783Z [ERROR] order-service - Rate limit exceeded for client latency=2143.67ms status=504 trace_id=a4949fbd0a3c4ce0
+2026-07-14T13:44:48.442783Z [DEBUG] order-service - Background job completed latency=86.84ms status=204 trace_id=aa9f6d7140214391
+2026-07-14T13:44:49.442783Z [DEBUG] order-service - Session validated latency=88.16ms status=200 trace_id=7b46c6ff1776473e
+2026-07-14T13:44:50.442783Z [DEBUG] gateway - Health check passed latency=117.2ms status=204 trace_id=b70545361ebd4535
+2026-07-14T13:44:51.442783Z [DEBUG] auth-service - Request processed successfully latency=143.11ms status=201 trace_id=cd449ec7b185451f
+2026-07-14T13:44:52.442783Z [DEBUG] auth-service - Request processed successfully latency=301.53ms status=201 trace_id=983a67ec9cb74bae
+2026-07-14T13:44:53.442783Z [INFO] payment-api - Session validated latency=77.09ms status=200 trace_id=7a619b797c0442f7
+2026-07-14T13:44:54.442783Z [INFO] inventory-api - Session validated latency=64.61ms status=200 trace_id=3b4a765741c24676
+2026-07-14T13:44:55.442783Z [INFO] auth-service - Health check passed latency=65.1ms status=201 trace_id=70363c36f9aa4b2e
+2026-07-14T13:44:56.442783Z [INFO] payment-api - Session validated latency=317.6ms status=201 trace_id=fcaded8e638e42c7
+2026-07-14T13:44:57.442783Z [WARN] gateway - Session validated latency=336.26ms status=204 trace_id=89936e785e164f91
+2026-07-14T13:44:58.442783Z [WARN] order-service - Cache hit for user profile latency=105.24ms status=201 trace_id=7e54006259ba41c1
+2026-07-14T13:44:59.442783Z [DEBUG] inventory-api - Health check passed latency=220.24ms status=201 trace_id=21d3b059ac164122
+2026-07-14T13:45:00.442783Z [INFO] gateway - Cache hit for user profile latency=207.39ms status=200 trace_id=d2624cd0ba61419f
+2026-07-14T13:45:01.442783Z [ERROR] order-service - Circuit breaker open for payment-api latency=2992.87ms status=503 trace_id=4b61ab72b1a54137
+2026-07-14T13:45:02.442783Z [DEBUG] payment-api - Request processed successfully latency=278.39ms status=204 trace_id=e6aec55d5cc547d5
+2026-07-14T13:45:03.442783Z [WARN] payment-api - Health check passed latency=231.14ms status=204 trace_id=a6402bec17e44097
+2026-07-14T13:45:04.442783Z [ERROR] gateway - HTTP 500 Internal Server Error latency=2782.95ms status=504 trace_id=900e95dde86e43e6
+2026-07-14T13:45:05.442783Z [ERROR] auth-service - Rate limit exceeded for client latency=2977.99ms status=500 trace_id=b0cb879fa2064811
+2026-07-14T13:45:06.442783Z [DEBUG] inventory-api - Session validated latency=334.52ms status=204 trace_id=a3c7cbf8aed54617
+2026-07-14T13:45:07.442783Z [ERROR] order-service - NullPointerException in handler latency=2417.88ms status=500 trace_id=a60b855aefc1468f
+2026-07-14T13:45:08.442783Z [INFO] order-service - Cache hit for user profile latency=151.64ms status=200 trace_id=b0c45845c1a74cc6
+2026-07-14T13:45:09.442783Z [WARN] order-service - Request processed successfully latency=107.58ms status=201 trace_id=bed163637a5a4c8d
+2026-07-14T13:45:10.442783Z [WARN] inventory-api - Request processed successfully latency=82.0ms status=201 trace_id=b2928e77d8d04cd2
+2026-07-14T13:45:11.442783Z [INFO] auth-service - Health check passed latency=307.58ms status=200 trace_id=05526a988bff432e
+2026-07-14T13:45:12.442783Z [ERROR] order-service - HTTP 500 Internal Server Error latency=2711.9ms status=500 trace_id=3ccdc834ef51454b
+2026-07-14T13:45:13.442783Z [INFO] payment-api - Health check passed latency=230.33ms status=204 trace_id=242ac3a27953462c
+2026-07-14T13:45:14.442783Z [INFO] gateway - Cache hit for user profile latency=336.13ms status=201 trace_id=0ad50d8e918d4dea
+2026-07-14T13:45:15.442783Z [DEBUG] auth-service - Background job completed latency=40.84ms status=200 trace_id=af94d2a475454085
+2026-07-14T13:45:16.442783Z [WARN] auth-service - Cache hit for user profile latency=100.12ms status=200 trace_id=d0b7047aea98413e
+2026-07-14T13:45:17.442783Z [ERROR] payment-api - Connection timeout to downstream service latency=2479.75ms status=500 trace_id=0fc29679cb6943ab
+2026-07-14T13:45:18.442783Z [INFO] payment-api - Health check passed latency=166.81ms status=204 trace_id=1c45b50e8ce648f2
+2026-07-14T13:45:19.442783Z [ERROR] auth-service - Connection timeout to downstream service latency=2397.49ms status=500 trace_id=36c2095567cc4ecf
+2026-07-14T13:45:20.442783Z [WARN] auth-service - Background job completed latency=131.3ms status=200 trace_id=db5104436ff44b28
+2026-07-14T13:45:21.442783Z [ERROR] order-service - Rate limit exceeded for client latency=985.88ms status=503 trace_id=7ba3014dfd2e43e3
+2026-07-14T13:45:22.442783Z [INFO] order-service - Health check passed latency=256.03ms status=204 trace_id=feb8a16974694efc
+2026-07-14T13:45:23.442783Z [WARN] payment-api - Background job completed latency=280.78ms status=204 trace_id=3bbf07390c2a4365
+2026-07-14T13:45:24.442783Z [WARN] payment-api - Request processed successfully latency=180.32ms status=200 trace_id=cf8bddf0f85c48ae
+2026-07-14T13:45:25.442783Z [ERROR] gateway - Circuit breaker open for payment-api latency=932.73ms status=504 trace_id=3dcee27e06454e53
+2026-07-14T13:45:26.442783Z [ERROR] auth-service - HTTP 500 Internal Server Error latency=2060.9ms status=500 trace_id=684ec2fbf9524733
+2026-07-14T13:45:27.442783Z [ERROR] payment-api - Rate limit exceeded for client latency=1813.3ms status=503 trace_id=8b6025b7d1514ca9
+2026-07-14T13:45:28.442783Z [INFO] inventory-api - Session validated latency=276.1ms status=200 trace_id=ea108524942b4e94
+2026-07-14T13:45:29.442783Z [ERROR] auth-service - Circuit breaker open for payment-api latency=1268.37ms status=504 trace_id=c9f2aac7d90447ac
+2026-07-14T13:45:30.442783Z [ERROR] payment-api - Rate limit exceeded for client latency=4339.64ms status=502 trace_id=fe54803fb5404783
+2026-07-14T13:45:31.442783Z [INFO] auth-service - Health check passed latency=166.24ms status=204 trace_id=f161421586344a5d
+2026-07-14T13:45:32.442783Z [INFO] inventory-api - Health check passed latency=253.4ms status=200 trace_id=b1c8217c5f474dbd
+2026-07-14T13:45:33.442783Z [INFO] order-service - Background job completed latency=232.54ms status=204 trace_id=ec002c6ce1424efb
+2026-07-14T13:45:34.442783Z [ERROR] inventory-api - NullPointerException in handler latency=3447.16ms status=500 trace_id=389adde2837e4e4a
+2026-07-14T13:45:35.442783Z [INFO] inventory-api - Background job completed latency=97.1ms status=204 trace_id=d6b837ebe7c6428e
+2026-07-14T13:45:36.442783Z [WARN] order-service - Request processed successfully latency=160.02ms status=204 trace_id=852f84b069684ff1
+2026-07-14T13:45:37.442783Z [INFO] order-service - Cache hit for user profile latency=325.95ms status=201 trace_id=0748b25a7eb840e3
+2026-07-14T13:45:38.442783Z [ERROR] order-service - Circuit breaker open for payment-api latency=1146.4ms status=500 trace_id=7ecb503d743e4a5a
+2026-07-14T13:45:39.442783Z [WARN] auth-service - Cache hit for user profile latency=254.49ms status=201 trace_id=cb05eb613ca2442c
+2026-07-14T13:45:40.442783Z [ERROR] auth-service - HTTP 500 Internal Server Error latency=1792.79ms status=503 trace_id=0f52f08a52194b47
+2026-07-14T13:45:41.442783Z [INFO] gateway - Health check passed latency=243.7ms status=200 trace_id=3891b81e80234f0f
+2026-07-14T13:45:42.442783Z [ERROR] gateway - NullPointerException in handler latency=1491.88ms status=503 trace_id=59a635a28be1463e
+2026-07-14T13:45:43.442783Z [ERROR] auth-service - NullPointerException in handler latency=2752.04ms status=502 trace_id=1a9c12659f264978
+2026-07-14T13:45:44.442783Z [WARN] inventory-api - Request processed successfully latency=53.42ms status=201 trace_id=1395c9befddc45a5
+2026-07-14T13:45:45.442783Z [ERROR] gateway - Connection timeout to downstream service latency=1568.4ms status=503 trace_id=07d65045e3ac43f4
+2026-07-14T13:45:46.442783Z [WARN] auth-service - Session validated latency=191.16ms status=204 trace_id=ff4604fa307642e8
+2026-07-14T13:45:47.442783Z [INFO] order-service - Cache hit for user profile latency=273.88ms status=200 trace_id=c7d0226a238f4cc7
+2026-07-14T13:45:48.442783Z [WARN] order-service - Background job completed latency=73.43ms status=204 trace_id=cfdfc1cb61864a26
+2026-07-14T13:45:49.442783Z [WARN] auth-service - Session validated latency=342.99ms status=201 trace_id=b761664211974b7e
+2026-07-14T13:45:50.442783Z [WARN] auth-service - Background job completed latency=193.52ms status=200 trace_id=64bfba2cd7bd431e
+2026-07-14T13:45:51.442783Z [ERROR] order-service - NullPointerException in handler latency=1131.55ms status=504 trace_id=96a00478b6634c20
+2026-07-14T13:45:52.442783Z [DEBUG] gateway - Session validated latency=286.75ms status=204 trace_id=9cfa9237a69b4ccd
+2026-07-14T13:45:53.442783Z [ERROR] inventory-api - Database query failed: deadlock detected latency=2361.79ms status=500 trace_id=da2a0e0cc8714614
+2026-07-14T13:45:54.442783Z [ERROR] auth-service - NullPointerException in handler latency=3759.87ms status=502 trace_id=32c1e1610aa7486e
+2026-07-14T13:45:55.442783Z [DEBUG] auth-service - Background job completed latency=55.29ms status=201 trace_id=a755d7c06fb347ac
+2026-07-14T13:45:56.442783Z [ERROR] order-service - Connection timeout to downstream service latency=3514.51ms status=502 trace_id=cbbd1723e3ba426c
+2026-07-14T13:45:57.442783Z [INFO] inventory-api - Session validated latency=197.17ms status=200 trace_id=f6123221adea46c1
+2026-07-14T13:45:58.442783Z [DEBUG] gateway - Background job completed latency=184.68ms status=204 trace_id=c18728160248495d
+2026-07-14T13:45:59.442783Z [INFO] gateway - Health check passed latency=331.75ms status=201 trace_id=b0791c82d0114177
+2026-07-14T13:46:00.442783Z [INFO] payment-api - Request processed successfully latency=66.03ms status=204 trace_id=ecffe76b67cc4a7c
+2026-07-14T13:46:01.442783Z [ERROR] inventory-api - Database query failed: deadlock detected latency=2341.5ms status=504 trace_id=1a875258ddc14d26
+2026-07-14T13:46:02.442783Z [ERROR] order-service - Connection timeout to downstream service latency=2770.7ms status=502 trace_id=ae75fd309e6f493c
+2026-07-14T13:46:03.442783Z [DEBUG] auth-service - Session validated latency=300.29ms status=201 trace_id=8290b8de5d1347a7
+2026-07-14T13:46:04.442783Z [INFO] gateway - Request processed successfully latency=282.66ms status=200 trace_id=d023bd57918b44f4
+2026-07-14T13:46:05.442783Z [ERROR] payment-api - Rate limit exceeded for client latency=4354.61ms status=503 trace_id=2e91e185c9474792
+2026-07-14T13:46:06.442783Z [DEBUG] inventory-api - Session validated latency=25.06ms status=200 trace_id=5b1b2f93cbf64c0f
+2026-07-14T13:46:07.442783Z [INFO] inventory-api - Cache hit for user profile latency=141.37ms status=204 trace_id=cef21fde087e4512
+2026-07-14T13:46:08.442783Z [INFO] inventory-api - Cache hit for user profile latency=135.27ms status=201 trace_id=18269db3d4d043e2
+2026-07-14T13:46:09.442783Z [WARN] gateway - Health check passed latency=291.01ms status=201 trace_id=fcfd4d4f75ec40bc
+2026-07-14T13:46:10.442783Z [ERROR] auth-service - HTTP 500 Internal Server Error latency=2583.69ms status=500 trace_id=367535953de3416b
+2026-07-14T13:46:11.442783Z [WARN] inventory-api - Session validated latency=250.81ms status=201 trace_id=0d088fac62714715
+2026-07-14T13:46:12.442783Z [INFO] order-service - Background job completed latency=251.27ms status=200 trace_id=35723c065f084adc
+2026-07-14T13:46:13.442783Z [INFO] payment-api - Session validated latency=199.55ms status=204 trace_id=2205ef6c41904265
+2026-07-14T13:46:14.442783Z [INFO] gateway - Cache hit for user profile latency=221.67ms status=204 trace_id=5605ef3396e74558
+2026-07-14T13:46:15.442783Z [ERROR] gateway - HTTP 500 Internal Server Error latency=4327.86ms status=503 trace_id=fb3bb1f773264d1a
+2026-07-14T13:46:16.442783Z [ERROR] gateway - NullPointerException in handler latency=3905.89ms status=503 trace_id=b74a7c3aed2c4269
+2026-07-14T13:46:17.442783Z [INFO] order-service - Background job completed latency=25.24ms status=204 trace_id=ba197bb4a4e04252
+2026-07-14T13:46:18.442783Z [WARN] payment-api - Request processed successfully latency=62.19ms status=200 trace_id=07a1d6be120c4469
+2026-07-14T13:46:19.442783Z [WARN] payment-api - Background job completed latency=268.15ms status=204 trace_id=1658a90518354703
+2026-07-14T13:46:20.442783Z [ERROR] inventory-api - HTTP 500 Internal Server Error latency=974.13ms status=503 trace_id=fa18175ef1cb4757
+2026-07-14T13:46:21.442783Z [DEBUG] gateway - Session validated latency=39.54ms status=204 trace_id=ecb6e28c64634ddd
+2026-07-14T13:46:22.442783Z [ERROR] gateway - Circuit breaker open for payment-api latency=3622.94ms status=503 trace_id=3dd8153574d645c1
+2026-07-14T13:46:23.442783Z [DEBUG] auth-service - Session validated latency=197.07ms status=200 trace_id=280c4bafa0ae4f0e
+2026-07-14T13:46:24.442783Z [WARN] gateway - Request processed successfully latency=278.02ms status=204 trace_id=7e437dd8ac4e4cd4
+2026-07-14T13:46:25.442783Z [WARN] order-service - Request processed successfully latency=118.71ms status=200 trace_id=786ed78636ea42fb
+2026-07-14T13:46:26.442783Z [INFO] inventory-api - Health check passed latency=156.99ms status=201 trace_id=cb2b8b4dbcdc4b73
+2026-07-14T13:46:27.442783Z [ERROR] order-service - Circuit breaker open for payment-api latency=851.93ms status=504 trace_id=5c77d65a61a54325
+2026-07-14T13:46:28.442783Z [WARN] payment-api - Request processed successfully latency=220.73ms status=200 trace_id=6f119c8d3ab24ecf
+2026-07-14T13:46:29.442783Z [DEBUG] payment-api - Background job completed latency=151.28ms status=204 trace_id=9488f8a3e272494f
+2026-07-14T13:46:30.442783Z [ERROR] auth-service - Database query failed: deadlock detected latency=3550.58ms status=502 trace_id=e3a70bf568174805
+2026-07-14T13:46:31.442783Z [INFO] gateway - Session validated latency=61.15ms status=204 trace_id=6293702275b3452e
+2026-07-14T13:46:32.442783Z [WARN] gateway - Background job completed latency=262.44ms status=204 trace_id=0ecd99f906a44076
+2026-07-14T13:46:33.442783Z [DEBUG] inventory-api - Request processed successfully latency=114.34ms status=201 trace_id=69d4264d165c41c9
+2026-07-14T13:46:34.442783Z [ERROR] auth-service - Circuit breaker open for payment-api latency=2814.75ms status=500 trace_id=8039fc503d684eb6
+2026-07-14T13:46:35.442783Z [INFO] gateway - Session validated latency=152.76ms status=201 trace_id=35711ee442f04747
+2026-07-14T13:46:36.442783Z [ERROR] order-service - Database query failed: deadlock detected latency=3645.0ms status=502 trace_id=caf000e94d344db0
+2026-07-14T13:46:37.442783Z [INFO] order-service - Session validated latency=123.55ms status=200 trace_id=6386c058b881474f
+2026-07-14T13:46:38.442783Z [WARN] payment-api - Background job completed latency=40.99ms status=201 trace_id=275880ac5f854940
+2026-07-14T13:46:39.442783Z [ERROR] order-service - Rate limit exceeded for client latency=3199.34ms status=503 trace_id=773a1edfea6044bd
+2026-07-14T13:46:40.442783Z [ERROR] payment-api - HTTP 500 Internal Server Error latency=4098.26ms status=502 trace_id=71e8d48e65f6499d
+2026-07-14T13:46:41.442783Z [ERROR] order-service - HTTP 500 Internal Server Error latency=2911.16ms status=502 trace_id=22b2aa6f81b74db0
+2026-07-14T13:46:42.442783Z [ERROR] gateway - Rate limit exceeded for client latency=2613.92ms status=502 trace_id=52cb12165ad3455d
+2026-07-14T13:46:43.442783Z [ERROR] gateway - Rate limit exceeded for client latency=3357.63ms status=502 trace_id=d3f0bb4542214b2d
+2026-07-14T13:46:44.442783Z [DEBUG] auth-service - Cache hit for user profile latency=148.63ms status=200 trace_id=fbf1272266d54615
+2026-07-14T13:46:45.442783Z [ERROR] payment-api - Connection timeout to downstream service latency=1031.04ms status=502 trace_id=d1e4f9ef16e94d50
+2026-07-14T13:46:46.442783Z [ERROR] payment-api - Circuit breaker open for payment-api latency=813.39ms status=503 trace_id=547e72015b334e59
+2026-07-14T13:46:47.442783Z [ERROR] gateway - Rate limit exceeded for client latency=4156.84ms status=500 trace_id=3df085af9a2647fd
+2026-07-14T13:46:48.442783Z [ERROR] auth-service - Rate limit exceeded for client latency=3402.16ms status=500 trace_id=486b5d5bba6c4f0b
+2026-07-14T13:46:49.442783Z [ERROR] payment-api - Database query failed: deadlock detected latency=2367.57ms status=503 trace_id=7f4687e195b84e5a
+2026-07-14T13:46:50.442783Z [INFO] order-service - Cache hit for user profile latency=36.01ms status=204 trace_id=de96446f71a74d5f
+2026-07-14T13:46:51.442783Z [ERROR] order-service - Connection timeout to downstream service latency=946.73ms status=504 trace_id=a4bb0b316251410b
+2026-07-14T13:46:52.442783Z [ERROR] order-service - Database query failed: deadlock detected latency=2253.1ms status=503 trace_id=8fd005c6d2714df0
+2026-07-14T13:46:53.442783Z [DEBUG] payment-api - Request processed successfully latency=53.06ms status=204 trace_id=efa2d0db22c940d7
+2026-07-14T13:46:54.442783Z [INFO] gateway - Background job completed latency=208.59ms status=201 trace_id=b560f3477358446f
+2026-07-14T13:46:55.442783Z [WARN] payment-api - Health check passed latency=197.86ms status=201 trace_id=4bf3207ad08b45b3
+2026-07-14T13:46:56.442783Z [ERROR] auth-service - Circuit breaker open for payment-api latency=1001.0ms status=504 trace_id=ee48e9a11d7442e9
+2026-07-14T13:46:57.442783Z [ERROR] order-service - Connection timeout to downstream service latency=2613.22ms status=503 trace_id=84d4040eb4394ff0
+2026-07-14T13:46:58.442783Z [ERROR] gateway - NullPointerException in handler latency=2352.5ms status=503 trace_id=6faec283a67e4219
+2026-07-14T13:46:59.442783Z [ERROR] inventory-api - Rate limit exceeded for client latency=2723.2ms status=503 trace_id=4123290ca3ce4b9d
+2026-07-14T13:47:00.442783Z [DEBUG] auth-service - Cache hit for user profile latency=157.32ms status=200 trace_id=e199722293e34f1b
+2026-07-14T13:47:01.442783Z [WARN] inventory-api - Cache hit for user profile latency=23.3ms status=204 trace_id=7ae1db2458a64f1c
+2026-07-14T13:47:02.442783Z [WARN] auth-service - Health check passed latency=56.87ms status=201 trace_id=f514561d9a4b49ec
+2026-07-14T13:47:03.442783Z [INFO] auth-service - Health check passed latency=279.71ms status=201 trace_id=0a6ea87af55d44fa
+2026-07-14T13:47:04.442783Z [INFO] inventory-api - Cache hit for user profile latency=189.38ms status=201 trace_id=f4720b3ac3f34ae3
+2026-07-14T13:47:05.442783Z [WARN] inventory-api - Background job completed latency=115.93ms status=201 trace_id=c9cfaeeabb6940df
+2026-07-14T13:47:06.442783Z [DEBUG] auth-service - Cache hit for user profile latency=186.58ms status=204 trace_id=320a1f1221c148f3
+2026-07-14T13:47:07.442783Z [WARN] order-service - Cache hit for user profile latency=228.43ms status=200 trace_id=c26d4fb1b57b421d
+2026-07-14T13:47:08.442783Z [DEBUG] order-service - Background job completed latency=265.25ms status=200 trace_id=4ac640c2303a46a5
+2026-07-14T13:47:09.442783Z [WARN] auth-service - Background job completed latency=154.27ms status=204 trace_id=0acdcd1fef834394
+2026-07-14T13:47:10.442783Z [DEBUG] auth-service - Session validated latency=300.29ms status=204 trace_id=e53552d5815441b3
+2026-07-14T13:47:11.442783Z [DEBUG] auth-service - Cache hit for user profile latency=55.49ms status=201 trace_id=418c74c0241e4b5d
+2026-07-14T13:47:12.442783Z [DEBUG] order-service - Health check passed latency=286.75ms status=201 trace_id=4a2077d15d384d35
+2026-07-14T13:47:13.442783Z [WARN] order-service - Request processed successfully latency=303.58ms status=201 trace_id=7a04aff98afc47cf
+2026-07-14T13:47:14.442783Z [DEBUG] gateway - Health check passed latency=218.75ms status=201 trace_id=089b93715f994bcb
+2026-07-14T13:47:15.442783Z [DEBUG] gateway - Health check passed latency=172.16ms status=204 trace_id=dfeb9dae5d134e3a
+2026-07-14T13:47:16.442783Z [DEBUG] auth-service - Cache hit for user profile latency=244.5ms status=201 trace_id=bcfe887e087c4ec9
+2026-07-14T13:47:17.442783Z [INFO] inventory-api - Request processed successfully latency=289.68ms status=200 trace_id=d2f25466f57a46c0
+2026-07-14T13:47:18.442783Z [WARN] order-service - Session validated latency=161.49ms status=200 trace_id=32f3301e57064109
+2026-07-14T13:47:19.442783Z [INFO] inventory-api - Background job completed latency=344.07ms status=201 trace_id=f9be7e7e49914c7b
+2026-07-14T13:47:20.442783Z [INFO] gateway - Health check passed latency=148.8ms status=204 trace_id=147912806c5049a0
+2026-07-14T13:47:21.442783Z [DEBUG] order-service - Cache hit for user profile latency=135.33ms status=201 trace_id=bdc16136aa7f4752
+2026-07-14T13:47:22.442783Z [INFO] auth-service - Health check passed latency=158.08ms status=201 trace_id=bf171097e76742b7
+2026-07-14T13:47:23.442783Z [DEBUG] order-service - Request processed successfully latency=284.77ms status=204 trace_id=7359999b474646ac
+2026-07-14T13:47:24.442783Z [INFO] payment-api - Background job completed latency=280.84ms status=204 trace_id=002626add21e4b24
+2026-07-14T13:47:25.442783Z [INFO] payment-api - Session validated latency=172.67ms status=201 trace_id=707cf71cb5974be7
+2026-07-14T13:47:26.442783Z [WARN] inventory-api - Background job completed latency=213.89ms status=204 trace_id=75202be0c53a40ba
+2026-07-14T13:47:27.442783Z [INFO] gateway - Background job completed latency=102.33ms status=201 trace_id=c44db36b77034b3d
+2026-07-14T13:47:28.442783Z [DEBUG] order-service - Background job completed latency=33.58ms status=200 trace_id=f374916408974c98
+2026-07-14T13:47:29.442783Z [DEBUG] order-service - Session validated latency=252.05ms status=204 trace_id=dda2abc283714146
+2026-07-14T13:47:30.442783Z [WARN] order-service - Session validated latency=275.34ms status=201 trace_id=ebdb40782f13497b
+2026-07-14T13:47:31.442783Z [WARN] payment-api - Session validated latency=315.56ms status=204 trace_id=ebdb332707a94ed4
+2026-07-14T13:47:32.442783Z [DEBUG] gateway - Health check passed latency=283.9ms status=201 trace_id=1c8a1431d4034517
+2026-07-14T13:47:33.442783Z [INFO] auth-service - Request processed successfully latency=134.55ms status=200 trace_id=cf0b762f3cee45d1
+2026-07-14T13:47:34.442783Z [DEBUG] gateway - Session validated latency=293.84ms status=201 trace_id=63f4b707930f47ec

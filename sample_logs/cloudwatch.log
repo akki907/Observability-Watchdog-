@@ -1,0 +1,6 @@
+2026-07-14T10:15:30.123Z	abc123-request-id-001	INFO	START RequestId: abc123-request-id-001 Version: $LATEST
+2026-07-14T10:15:30.456Z	abc123-request-id-001	ERROR	Connection timeout to downstream payment service
+2026-07-14T10:15:30.789Z	abc123-request-id-001	INFO	END RequestId: abc123-request-id-001
+2026-07-14T10:15:31.012Z	def456-request-id-002	WARN	Slow query detected on orders table
+{"@timestamp":"2026-07-14T10:15:32.345Z","@message":"{\"level\":\"ERROR\",\"service\":\"inventory-api\",\"message\":\"Database deadlock detected\",\"latency_ms\":2100,\"status_code\":500,\"trace_id\":\"cw-json-001\"}","@logStream":"inventory-api/production"}
+{"@timestamp":"2026-07-14T10:15:33.678Z","@message":"{\"level\":\"INFO\",\"service\":\"gateway\",\"message\":\"Health check passed\",\"latency_ms\":25,\"status_code\":200}","@logStream":"gateway/production","requestId":"cw-req-789"}

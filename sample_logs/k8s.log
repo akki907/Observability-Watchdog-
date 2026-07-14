@@ -1,0 +1,5 @@
+2026-07-14T10:15:30.123456789Z stdout F {"level":"INFO","service":"payment-api","message":"Request processed successfully","latency_ms":120,"status_code":200,"trace_id":"k8s-trace-001"}
+2026-07-14T10:15:31.456789012Z stderr F {"level":"ERROR","service":"payment-api","message":"Connection timeout to downstream service","latency_ms":3200,"status_code":503,"trace_id":"k8s-trace-002"}
+2026-07-14T10:15:32.789012345Z stdout F {"level":"WARN","service":"order-service","message":"Slow database query detected","latency_ms":890,"status_code":200,"trace_id":"k8s-trace-003"}
+{"log":"{\"level\":\"ERROR\",\"service\":\"gateway\",\"message\":\"Upstream service unavailable\",\"status_code\":502}\n","stream":"stderr","time":"2026-07-14T10:15:33.012345678Z"}
+{"log":"{\"level\":\"INFO\",\"service\":\"auth-service\",\"message\":\"Session validated\",\"latency_ms\":45,\"status_code\":200}\n","stream":"stdout","time":"2026-07-14T10:15:34.345678901Z"}

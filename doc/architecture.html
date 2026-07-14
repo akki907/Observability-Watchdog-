@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Observability Watchdog — Architecture</title>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --surface: #1a2332;
+      --border: #2d3a4f;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --accent-dim: #388bfd33;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 2rem 2.5rem;
+    }
+
+    header h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.75rem;
+      font-weight: 600;
+    }
+
+    header p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 720px;
+    }
+
+    nav {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 0.75rem 2.5rem;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      overflow-x: auto;
+    }
+
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      margin-right: 1.25rem;
+      font-size: 0.875rem;
+      white-space: nowrap;
+    }
+
+    nav a:hover { text-decoration: underline; }
+
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2rem 2.5rem 4rem;
+    }
+
+    section {
+      margin-bottom: 3rem;
+      scroll-margin-top: 4rem;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin: 0 0 0.75rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      margin: 1.5rem 0 0.75rem;
+      color: var(--accent);
+    }
+
+    p { margin: 0 0 1rem; }
+
+    .diagram {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin: 1rem 0 1.5rem;
+      overflow-x: auto;
+    }
+
+    .mermaid {
+      display: flex;
+      justify-content: center;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.65rem 0.85rem;
+      text-align: left;
+    }
+
+    th {
+      background: var(--surface);
+      font-weight: 600;
+    }
+
+    tr:nth-child(even) td { background: #141c27; }
+
+    code {
+      background: var(--accent-dim);
+      color: var(--accent);
+      padding: 0.15rem 0.4rem;
+      border-radius: 4px;
+      font-size: 0.85em;
+    }
+
+    pre {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      overflow-x: auto;
+      font-size: 0.82rem;
+      line-height: 1.5;
+      margin: 1rem 0 1.5rem;
+    }
+
+    pre code {
+      background: none;
+      padding: 0;
+      color: var(--text);
+    }
+
+    strong { color: #fff; }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: var(--muted);
+      font-size: 0.8rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Observability Watchdog — Architecture</h1>
+    <p>System architecture for the <strong>Intelligent Observability &amp; Event Watchdog</strong> MVP. Supported log formats: generic, Kubernetes, AWS CloudWatch, Azure Monitor — each tagged with <code>source_format</code>.</p>
+  </header>
+
+  <nav>
+    <a href="#system-context">1. System Context</a>
+    <a href="#layered">2. Layered Architecture</a>
+    <a href="#pipeline">3. Ingestion Pipeline</a>
+    <a href="#agent">4. LangGraph Agent</a>
+    <a href="#data-model">5. Data Model</a>
+    <a href="#streamlit">6. Streamlit</a>
+    <a href="#structure">7. Project Structure</a>
+    <a href="#decisions">8. Design Decisions</a>
+    <a href="#config">9. Configuration</a>
+  </nav>
+
+  <main>
+    <section id="system-context">
+      <h2>1. System Context</h2>
+      <p>High-level view of actors, external systems, and the main application boundary.</p>
+      <div class="diagram">
+        <pre class="mermaid">
+flowchart TB
+    subgraph users [Users]
+        SRE[SRE / Operator]
+    end
+
+    subgraph app [Observability Watchdog]
+        API[FastAPI Backend]
+        UI[Streamlit Dashboard]
+        DB[(SQLite)]
+    end
+
+    subgraph external [External]
+        Gemini[Google Gemini API]
+        MockWebhook[Mock Webhook Endpoint]
+    end
+
+    subgraph sources [Log Sources]
+        SyntheticGen[Synthetic Log Generator]
+        BatchUpload[Batch Log Upload]
+    end
+
+    SRE --> UI
+    SRE --> API
+    UI -->|REST HTTP| API
+    SyntheticGen --> API
+    BatchUpload --> API
+    API --> DB
+    API --> Gemini
+    API --> MockWebhook
+        </pre>
+      </div>
+    </section>
+
+    <section id="layered">
+      <h2>2. Layered Architecture</h2>
+      <p>The backend follows <strong>Clean Architecture</strong> with Repository Pattern and a thin API layer.</p>
+      <div class="diagram">
+        <pre class="mermaid">
+flowchart TB
+    subgraph presentation [Presentation Layer]
+        Streamlit[streamlit_app/]
+        FastAPIRoutes[backend/app/api/]
+    end
+
+    subgraph application [Application Layer]
+        LogService[LogService]
+        AnomalyService[AnomalyService]
+        AlertService[AlertService]
+        IncidentService[IncidentService]
+        HealthService[HealthService]
+    end
+
+    subgraph domain [Domain / Intelligence Layer]
+        Parser[ingestion/parser]
+        Generator[ingestion/generator]
+        ErrorRateDetector[detectors/error_rate]
+        LatencyDetector[detectors/latency]
+        AlertEngine[alerts/engine]
+        IncidentAnalyzer[ai/analyzer]
+        LangGraphAgent[ai/agent/graph]
+    end
+
+    subgraph infrastructure [Infrastructure Layer]
+        Repositories[repositories/]
+        SQLAlchemy[SQLAlchemy ORM]
+        SQLite[(watchdog.db)]
+        WebhookClient[alerts/webhook]
+    end
+
+    Streamlit --> FastAPIRoutes
+    FastAPIRoutes --> LogService
+    FastAPIRoutes --> AnomalyService
+    FastAPIRoutes --> AlertService
+    FastAPIRoutes --> IncidentService
+    FastAPIRoutes --> HealthService
+
+    LogService --> Parser
+    LogService --> ErrorRateDetector
+    LogService --> LatencyDetector
+    LogService --> AlertEngine
+    LogService --> IncidentAnalyzer
+    IncidentAnalyzer --> LangGraphAgent
+
+    LogService --> Repositories
+    AnomalyService --> Repositories
+    AlertService --> Repositories
+    IncidentService --> Repositories
+    AlertEngine --> WebhookClient
+    LangGraphAgent --> Repositories
+
+    Repositories --> SQLAlchemy
+    SQLAlchemy --> SQLite
+        </pre>
+      </div>
+    </section>
+
+    <section id="pipeline">
+      <h2>3. Log Ingestion &amp; Anomaly Pipeline</h2>
+      <p>End-to-end flow from raw logs to alerts and incidents.</p>
+      <div class="diagram">
+        <pre class="mermaid">
+sequenceDiagram
+    participant Client as Client / Streamlit
+    participant API as FastAPI /logs
+    participant Parser as Log Parser
+    participant LogSvc as LogService
+    participant DB as SQLite
+    participant Detect as Statistical Detectors
+    participant Agent as LangGraph Agent
+    participant Alert as Alert Engine
+    participant Webhook as Mock Webhook
+
+    Client->>API: POST /logs/ingest or /logs/generate
+    API->>LogSvc: ingest_lines(lines)
+    LogSvc->>Parser: parse_log_line per line
+    Parser-->>LogSvc: ParsedLogEntry
+    LogSvc->>DB: persist log_entries
+
+    LogSvc->>Detect: ErrorRateDetector + LatencyDetector
+    Detect-->>LogSvc: DetectionResult
+
+    alt anomaly detected
+        LogSvc->>DB: persist anomaly
+        LogSvc->>Agent: investigate anomaly
+        Agent->>DB: tool calls search_logs / summarize_errors
+        Agent-->>LogSvc: IncidentAnalysis
+        LogSvc->>DB: persist incident
+
+        alt threshold breached
+            LogSvc->>Alert: evaluate + create alert
+            Alert->>Webhook: POST simulated payload
+            Alert->>DB: persist alert + webhook_log
+        end
+    end
+
+    LogSvc-->>API: LogIngestResponse
+    API-->>Client: counts + anomalies + alerts
+        </pre>
+      </div>
+    </section>
+
+    <section id="agent">
+      <h2>4. LangGraph Incident Agent</h2>
+      <p>Multi-step agent loop powered by <strong>Google Gemini</strong> (<code>gemini-flash-latest</code>). Runs <strong>after</strong> statistical detection; falls back to rule-based templates if the API key is missing or the agent fails.</p>
+      <div class="diagram">
+        <pre class="mermaid">
+stateDiagram-v2
+    [*] --> PrepareContext: anomaly + related logs
+    PrepareContext --> AgentNode: system prompt + context
+    AgentNode --> ToolsNode: tool_calls present
+    AgentNode --> Finalize: no tool_calls OR max iterations
+    ToolsNode --> AgentNode: tool results
+    Finalize --> [*]: IncidentAnalysisOutput
+
+    note right of AgentNode
+        Gemini decides:
+        search_logs
+        summarize_errors
+        get_anomaly_context
+    end note
+
+    note right of Finalize
+        Structured output:
+        summary, root_cause,
+        severity, confidence,
+        recommendations
+    end note
+        </pre>
+      </div>
+
+      <h3>Agent tools</h3>
+      <table>
+        <thead>
+          <tr><th>Tool</th><th>Purpose</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>search_logs</code></td><td>Filter logs by service, level, keyword, time window</td></tr>
+          <tr><td><code>summarize_errors</code></td><td>Top error messages and affected services</td></tr>
+          <tr><td><code>get_anomaly_context</code></td><td>Detector metrics, z-score, observation window</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="data-model">
+      <h2>5. Data Model</h2>
+      <p>Five primary tables in SQLite.</p>
+      <div class="diagram">
+        <pre class="mermaid">
+erDiagram
+    log_entries {
+        int id PK
+        datetime timestamp
+        string level
+        string service
+        text message
+        float latency_ms
+        int status_code
+        string trace_id
+        string source_format
+        text raw_line
+        datetime ingested_at
+    }
+
+    anomalies {
+        int id PK
+        string detector_type
+        string metric_name
+        float value
+        float threshold
+        float z_score
+        datetime window_start
+        datetime window_end
+        datetime detected_at
+        text log_entry_ids
+    }
+
+    incidents {
+        int id PK
+        int anomaly_id FK
+        text summary
+        text root_cause
+        string severity
+        float confidence
+        text recommendations
+        string analysis_source
+        text agent_trace
+        datetime created_at
+    }
+
+    alerts {
+        int id PK
+        int anomaly_id FK
+        string severity
+        text message
+        string channel
+        text payload
+        bool acknowledged
+        datetime acknowledged_at
+        datetime created_at
+    }
+
+    webhook_log {
+        int id PK
+        int alert_id FK
+        string url
+        text payload
+        int response_status
+        datetime sent_at
+    }
+
+    anomalies ||--o{ incidents : generates
+    anomalies ||--o{ alerts : triggers
+    alerts ||--o{ webhook_log : delivers
+        </pre>
+      </div>
+    </section>
+
+    <section id="streamlit">
+      <h2>6. Streamlit Dashboard</h2>
+      <p>Multi-page demo UI consuming the FastAPI REST API. The Dashboard overlays red dashed vertical spike markers on error-rate and latency charts at detected anomaly timestamps. Log Explorer supports filtering by <code>source_format</code>.</p>
+      <div class="diagram">
+        <pre class="mermaid">
+flowchart LR
+    subgraph pages [Streamlit Pages]
+        Home[app.py Home]
+        Dashboard[1 Dashboard]
+        LogExplorer[2 Log Explorer]
+        Anomalies[3 Anomalies]
+        Alerts[4 Alerts]
+        Incidents[5 Incidents]
+    end
+
+    subgraph charts [Plotly Charts]
+        ErrorRate[Error Rate Over Time]
+        Latency[Latency Trend]
+        Volume[Log Volume]
+        AnomalyScatter[Anomaly Scatter]
+    end
+
+    APIClient[api_client.py]
+
+    Dashboard --> APIClient
+    LogExplorer --> APIClient
+    Anomalies --> APIClient
+    Alerts --> APIClient
+    Incidents --> APIClient
+
+    Dashboard --> ErrorRate
+    Dashboard --> Latency
+    Dashboard --> Volume
+    Anomalies --> AnomalyScatter
+
+    APIClient -->|GET POST PATCH| FastAPI[FastAPI :8000]
+        </pre>
+      </div>
+    </section>
+
+    <section id="structure">
+      <h2>7. Project Structure</h2>
+      <pre><code>observable_agent/
+├── backend/
+│   ├── app/                 # FastAPI, services, repositories, models, schemas
+│   ├── ingestion/           # Parser + synthetic log generator
+│   ├── detectors/           # Z-score error-rate, EWMA latency
+│   ├── alerts/              # Alert engine + simulated webhook
+│   └── ai/
+│       ├── analyzer.py      # Facade: agent primary, rule fallback
+│       └── agent/           # LangGraph + Gemini workflow
+├── streamlit_app/           # Demo dashboard (5 pages)
+├── tests/                   # Unit tests
+├── sample_logs/             # Pre-generated sample data (generic, k8s, cloudwatch, azure)
+└── doc/                     # Architecture documentation</code></pre>
+    </section>
+
+    <section id="decisions">
+      <h2>8. Design Decisions &amp; Trade-offs</h2>
+      <table>
+        <thead>
+          <tr><th>Decision</th><th>Choice</th><th>Rationale</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Anomaly detection</td><td>Z-score + EWMA (statistical)</td><td>Explainable, no black-box ML for MVP</td></tr>
+          <tr><td>Incident analysis</td><td>LangGraph + Gemini agent</td><td>Real multi-step investigation with tools</td></tr>
+          <tr><td>Fallback</td><td>Rule-based templates</td><td>Demo works without API key</td></tr>
+          <tr><td>Database</td><td>SQLite + sync SQLAlchemy</td><td>Zero-infra, simple MVP</td></tr>
+          <tr><td>Detection timing</td><td>Inline on ingest</td><td>No Celery/Redis required</td></tr>
+          <tr><td>Alerts</td><td>Simulated webhook (logged)</td><td>PagerDuty/Slack out of scope</td></tr>
+          <tr><td>Auth</td><td>None</td><td>JWT stretch goal</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="config">
+      <h2>9. Configuration</h2>
+      <p>Key environment variables (see <code>.env.example</code>):</p>
+      <table>
+        <thead>
+          <tr><th>Variable</th><th>Default</th><th>Purpose</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>GOOGLE_API_KEY</code></td><td>—</td><td>Gemini API key</td></tr>
+          <tr><td><code>GEMINI_MODEL</code></td><td><code>gemini-flash-latest</code></td><td>LLM model</td></tr>
+          <tr><td><code>AGENT_ENABLED</code></td><td><code>true</code></td><td>Enable LangGraph agent</td></tr>
+          <tr><td><code>AGENT_MAX_ITERATIONS</code></td><td><code>5</code></td><td>Max tool-calling loops</td></tr>
+          <tr><td><code>ANOMALY_ZSCORE_THRESHOLD</code></td><td><code>2.5</code></td><td>Spike sensitivity</td></tr>
+          <tr><td><code>ALERT_ERROR_RATE_PCT</code></td><td><code>10.0</code></td><td>Error-rate alert threshold</td></tr>
+          <tr><td><code>ALERT_LATENCY_MS</code></td><td><code>2000</code></td><td>Latency alert threshold</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    Observability Watchdog MVP — Architecture Documentation
+  </footer>
+
+  <script>
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: "dark",
+      securityLevel: "loose",
+      flowchart: { useMaxWidth: true, htmlLabels: true },
+      sequence: { useMaxWidth: true }
+    });
+  </script>
+</body>
+</html>
