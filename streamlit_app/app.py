@@ -1,5 +1,7 @@
 """Streamlit dashboard entry point."""
 
+import os
+
 import streamlit as st
 
 st.set_page_config(
@@ -22,4 +24,5 @@ Use the sidebar to navigate:
 """
 )
 
-st.info("Ensure the FastAPI backend is running on http://localhost:8000")
+api_base_url = os.getenv("API_BASE_URL", "http://localhost:8000")
+st.info(f"FastAPI backend: {api_base_url}")

@@ -27,17 +27,30 @@ tests/                Unit tests for parser, detectors, alerts, agent
 ## Setup
 
 ```bash
+make setup
+# Add your key to .env:
+# GOOGLE_API_KEY=your-gemini-api-key
+```
+
+Or manually:
+
+```bash
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env
-# Add your key to .env:
-# GOOGLE_API_KEY=your-gemini-api-key
 ```
 
 If upgrading from a previous version, delete `watchdog.db` so new incident columns are created.
 
 ## Run
+
+```bash
+make api        # Terminal 1 — FastAPI on http://localhost:8000
+make dashboard  # Terminal 2 — Streamlit on http://localhost:8501
+```
+
+Or manually:
 
 **Terminal 1 — API:**
 ```bash
@@ -50,6 +63,29 @@ PYTHONPATH=. streamlit run streamlit_app/app.py
 ```
 
 Open http://localhost:8501 and click **Generate & Ingest Sample Logs** on the Dashboard.
+
+## Docker
+
+```bash
+make docker-up
+```
+
+Or manually:
+
+```bash
+cp .env.example .env
+# Set GOOGLE_API_KEY in .env for Gemini agent support
+
+docker compose up --build
+```
+
+| Service | URL |
+|---------|-----|
+| API | http://localhost:8000 |
+| Dashboard | http://localhost:8501 |
+| API docs | http://localhost:8000/docs |
+
+SQLite data is persisted in the `watchdog-data` Docker volume. Stop with `docker compose down`; add `-v` to remove the volume.
 
 ## Incident Agent (LangGraph + Gemini)
 
@@ -112,6 +148,12 @@ Filter in Log Explorer or via API: `GET /api/v1/logs?source_format=k8s`
 ## Tests
 
 ```bash
+make test
+```
+
+Or:
+
+```bash
 PYTHONPATH=. pytest tests/ -v
 ```
 
@@ -137,5 +179,5 @@ Pre-generated samples:
 Regenerate all:
 
 ```bash
-PYTHONPATH=. python scripts/generate_sample_logs.py
+make sample-logs
 ```
